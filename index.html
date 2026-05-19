@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    
+    <div id="pantalla-juego">
+      
+      
+      <header>
+        <img src="images/logo.svg" alt="Rock Paper Scissors" />
+        <div id="marcador">
+          <p>SCORE</p>
+          <span id="puntos">0</span>
+        </div>
+      </header>
+
+      
+      <div id="opciones">
+        <button id="btn-papel">
+          <img src="images/icon-paper.svg" alt="Papel" />
+        </button>
+        <button id="btn-tijera">
+          <img src="images/icon-scissors.svg" alt="Tijera" />
+        </button>
+        <button id="btn-piedra">
+          <img src="images/icon-rock.svg" alt="Piedra" />
+        </button>
+      </div>
+
+    </div>
+
+    
+    <div id="pantalla-resultado" class="oculto">
+      <div>
+        <p>TÚ ELEGISTE</p>
+        <div id="tu-eleccion"></div>
+      </div>
+      <div id="mensaje-resultado">
+        <h2 id="texto-resultado"></h2>
+        <button id="btn-jugar-de-nuevo">PLAY AGAIN</button>
+      </div>
+      <div>
+        <p>LA CASA ELIGIÓ</p>
+        <div id="eleccion-casa"></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

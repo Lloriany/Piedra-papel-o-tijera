@@ -1,0 +1,262 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Barlow Semi Condensed', sans-serif;
+  background: radial-gradient(circle, hsl(214, 47%, 23%), hsl(237, 48%, 15%));
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  color: white;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid hsl(246, 11%, 37%);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  width: 100%;
+  max-width: 700px;
+  margin-bottom: 4rem;
+}
+
+
+#marcador {
+  background: white;
+  color: hsl(229, 25%, 31%);
+  text-align: center;
+  padding: 0.5rem 2rem;
+  border-radius: 8px;
+}
+
+#marcador p {
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  color: hsl(229, 64%, 46%);
+}
+
+#puntos {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+
+#opciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+#btn-papel img,
+#btn-tijera img,
+#btn-piedra img {
+  width: 120px;
+  height: 120px;
+}
+
+
+.oculto {
+  display: none;
+}
+
+
+#opciones button {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+#btn-papel {
+  background: linear-gradient(to bottom, hsl(230, 89%, 62%), hsl(229, 64%, 46%));
+  box-shadow: 0 6px 0 hsl(229, 64%, 46%);
+}
+
+#btn-tijera {
+  background: linear-gradient(to bottom, hsl(39, 89%, 49%), hsl(28, 76%, 44%));
+  box-shadow: 0 6px 0 hsl(28, 76%, 44%);
+}
+
+#btn-piedra {
+  background: linear-gradient(to bottom, hsl(349, 71%, 52%), hsl(347, 75%, 35%));
+  box-shadow: 0 6px 0 hsl(347, 75%, 35%);
+}
+
+
+#opciones button::after {
+  content: '';
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: inset 0 4px 0 rgba(0,0,0,0.2);
+}
+
+#opciones button {
+  position: relative;
+}
+
+#opciones button img {
+  width: 50px;
+  height: 50px;
+  position: relative;
+  z-index: 1;
+}
+
+
+#opciones {
+  display: grid;
+  grid-template-areas: 
+    "papel tijera"
+    "piedra piedra";
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+#btn-papel { grid-area: papel; }
+#btn-tijera { grid-area: tijera; }
+#btn-piedra { 
+  grid-area: piedra; 
+  justify-self: center;
+}
+
+
+#pantalla-resultado {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  margin-top: 4rem;
+  flex-wrap: wrap;
+}
+
+
+#tu-eleccion,
+#eleccion-casa {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#tu-eleccion img,
+#eleccion-casa img {
+  width: 60px;
+  height: 60px;
+}
+
+
+#mensaje-resultado {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+#texto-resultado {
+  font-size: 3rem;
+  font-weight: 700;
+  color: white;
+}
+
+
+#btn-jugar-de-nuevo {
+  background: white;
+  color: hsl(229, 25%, 31%);
+  border: none;
+  padding: 0.8rem 3rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+#btn-jugar-de-nuevo:hover {
+  color: red;
+}
+
+@media (max-width: 768px) {
+
+  body {
+    padding: 1rem;
+  }
+
+  header {
+    padding: 0.8rem 1rem;
+  }
+
+  header img {
+    width: 120px;
+  }
+
+  #puntos {
+    font-size: 2.5rem;
+  }
+
+  
+  #opciones button {
+    width: 120px;
+    height: 120px;
+  }
+
+  #opciones button img {
+    width: 40px;
+    height: 40px;
+  }
+
+  #opciones button::after {
+    width: 85px;
+    height: 85px;
+  }
+
+ 
+  #pantalla-resultado {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  #texto-resultado {
+    font-size: 2.5rem;
+  }
+
+  #tu-eleccion,
+  #eleccion-casa {
+    width: 120px;
+    height: 120px;
+  }
+
+  #tu-eleccion img,
+  #eleccion-casa img {
+    width: 50px;
+    height: 50px;
+  }
+}
